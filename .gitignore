@@ -7,6 +7,8 @@ __pycache__/
 # Virtual environments
 .venv/
 env/
+venv/
+monitoring-app/venv/
 
 # Environment variables (IMPORTANT)
 .env
